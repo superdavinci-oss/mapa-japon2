@@ -1,0 +1,19 @@
+:root{--bg:#fffaf3;--ink:#1f2937;--brand:#e60026;--border:#e5e7eb}
+*{box-sizing:border-box}body{margin:0;font-family:'Noto Sans',sans-serif;color:var(--ink);background:var(--bg)}
+.wrap{max-width:1200px;margin:0 auto;padding:12px}
+.map-shell{position:relative;border:1px solid var(--border);border-radius:14px;background:#fff;box-shadow:0 6px 20px rgba(0,0,0,.06);overflow:hidden;min-height:800px}
+.leaflet-container{height:800px;width:100%}
+.drawer-toggle{position:absolute;z-index:800;top:12px;left:12px}
+.drawer-btn{border:none;background:#fff;border:1px solid var(--border);padding:8px 12px;border-radius:999px;cursor:pointer;font-weight:700;box-shadow:0 3px 10px rgba(0,0,0,.08)}
+.drawer{position:absolute;z-index:820;top:12px;left:12px;width:300px;max-width:86vw;background:#fff8e1;border:1px solid var(--border);border-radius:12px;box-shadow:0 12px 26px rgba(0,0,0,.12);padding:12px;transform:translateX(-110%);transition:transform .22s ease}
+.drawer.open{transform:translateX(0)}
+.drawer h3{margin:4px 0 10px;font-size:16px}
+.row{display:flex;gap:8px;flex-wrap:wrap}
+.chip{font-size:13px;border:1px dashed #e6c48f;background:#ffe4b5;padding:6px 10px;border-radius:999px;cursor:pointer;user-select:none}.chip.active{background:#ffd39a}
+.map-legend{position:absolute;z-index:830;right:12px;bottom:12px;background:#fff;border:1px solid var(--border);border-radius:12px;box-shadow:0 8px 20px rgba(0,0,0,.12);padding:8px 10px;display:flex;gap:14px;align-items:center;font-size:13px}
+.map-legend span{display:flex;align-items:center;gap:6px}.map-legend i{display:inline-block;width:14px;height:14px;border-radius:50%}
+.inset-tokyo{position:absolute;bottom:12px;right:12px;width:280px;height:260px;border:3px solid var(--brand);border-radius:8px;background:#fff;z-index:820;display:flex;flex-direction:column}
+.inset-tokyo .title{background:var(--brand);color:#fff;padding:6px 8px;border-top-left-radius:6px;border-top-right-radius:6px;font-weight:700;text-align:center}
+.inset-tokyo .map{flex:1}
+.leaflet-tooltip.city-label{background:#fff;border:1px solid var(--border);color:var(--ink);padding:4px 6px;border-radius:6px;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.12)}
+@media (max-width:768px){.leaflet-container{height:560px}.inset-tokyo{width:220px;height:200px}}

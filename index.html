@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mapa Interactivo Japón — Directo a Japón</title>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="wrap">
+    <header>
+        <h1>Mapa Interactivo — Directo a Japón</h1>
+    </header>
+    <section class="map-shell">
+        <div class="drawer-toggle">
+            <button id="btnFilter" class="drawer-btn" aria-expanded="false">📍 Filtros</button>
+        </div>
+        <aside id="drawer" class="drawer" aria-hidden="true">
+            <h3>Filtros</h3>
+            <div class="row" id="filterRows"></div>
+            <p style="margin-top:10px;font-size:13px;color:#666">Toca un chip para mostrar/ocultar esa capa.</p>
+        </aside>
+        <div id="map-japan" class="map-view">
+            <div id="leaf-japan" class="leaflet-container" aria-label="Mapa de Japón"></div>
+        </div>
+        <div class="inset-tokyo" role="region" aria-label="Mapa de Tokio">
+            <div class="title">🗼 Tokio</div>
+            <div class="map" id="inset-wrapper">
+                <div id="leaf-tokyo" class="leaflet-container"></div>
+            </div>
+        </div>
+        <div class="map-legend" role="note">
+            <span><i style="background:#e60026"></i> Ciudades</span>
+            <span><i style="background:#3b82f6"></i> Barrios (Tokio)</span>
+        </div>
+    </section>
+</div>
+<script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
